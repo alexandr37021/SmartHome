@@ -1,0 +1,28 @@
+# Android
+*.apk
+*.aar
+*.ap_
+*.aab
+*.dex
+*.class
+app/build/
+build/
+.gradle/
+local.properties
+*.log
+captures/
+
+# IDEA
+.idea/
+*.iml
+
+# System
+.DS_Store
+Thumbs.db
+
+# Gradle
+.gradle
+
+# C++ builds
+.externalNativeBuild/
+.cxx/
